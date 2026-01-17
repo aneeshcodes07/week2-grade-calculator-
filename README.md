@@ -35,9 +35,9 @@ It accepts marks for multiple students, calculates averages, assigns grades with
 # Navigate to the project folder
 cd week2-grade-calculator
 
-# Run the program
+# Run the program'''
 
-Grading System
+## Grading System
 A: 90-100 (Excellent!)
 B: 80-89 (Very Good!)
 C: 70-79 (Good)
@@ -79,7 +79,7 @@ Class Average: 84.8
 Highest Average: 88.3 (John Smith)
 Lowest Average: 81.3 (Sarah Johnson)
 
-Challenges & Solutions
+## Challenges & Solutions
 Challenge: Handling invalid marks input
 
 Solution: Used while loop with try-except to validate
