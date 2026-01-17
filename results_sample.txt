@@ -1,0 +1,23 @@
+# Student Grade Calculator – Week 2
+
+## Project Description
+A Python application that calculates student grades using control flow and data structures. It processes multiple students, assigns grades with personalized comments, and generates class statistics.
+
+## What I Learned
+- Conditional logic using if/elif/else
+- List operations and data storage
+- For and while loops
+- Error handling using try-except
+- Writing reusable functions
+
+## Features
+- Processes multiple students
+- Grade calculation based on averages
+- Personalized comments for each student
+- Class statistics (average, highest, lowest)
+- Input validation for all inputs
+- Formatted output table
+
+## How to Run
+```bash
+python grade_calculator.py
