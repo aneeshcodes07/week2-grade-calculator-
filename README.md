@@ -36,5 +36,60 @@ It accepts marks for multiple students, calculates averages, assigns grades with
 cd week2-grade-calculator
 
 # Run the program
+
+Grading System
+A: 90-100 (Excellent!)
+B: 80-89 (Very Good!)
+C: 70-79 (Good)
+D: 60-69 (Needs Improvement)
+F: 0-59 (Failed - Please seek help)
+
+Sample output:
+===========================================
+      STUDENT GRADE CALCULATOR
+===========================================
+
+Number of students: 3
+
+=== STUDENT 1 ===
+Name: John Smith
+Math: 85
+Science: 92
+English: 88
+
+=== STUDENT 2 ===
+Name: Sarah Johnson
+Math: 78
+Science: 81
+English: 85
+
+===========================================
+            RESULTS SUMMARY
+===========================================
+Name           | Avg | Grade | Comment
+---------------+-----+-------+-----------------
+John Smith     | 88.3|   B   | Very Good!
+Sarah Johnson  | 81.3|   B   | Very Good!
+
+===========================================
+          CLASS STATISTICS
+===========================================
+Total Students: 2
+Class Average: 84.8
+Highest Average: 88.3 (John Smith)
+Lowest Average: 81.3 (Sarah Johnson)
+
+Challenges & Solutions
+Challenge: Handling invalid marks input
+
+Solution: Used while loop with try-except to validate
+
+Challenge: Formatting the results table
+
+Solution: Used string formatting with fixed widths
+
+Challenge: Calculating multiple statistics
+
+Solution: Used list comprehensions and built-in functions
 python grade_calculator.py
 # week2-grade-calculator-
